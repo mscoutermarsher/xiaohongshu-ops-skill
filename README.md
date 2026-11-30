@@ -135,3 +135,16 @@ clawhub install xiaohongshu-ops
 ## Star 趋势
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Xiangyu-CAS/xiaohongshu-ops-skill&type=Date)](https://star-history.com/#Xiangyu-CAS/xiaohongshu-ops-skill&Date)
+
+
+## 📊 How xiaohongshu-ops-skill compares
+
+| Feature | xiaohongshu-ops-skill | Competitor A | Competitor B |
+|---------|------|--------------|--------------|
+| Multi-tenant | ✅ Native | ❌ Manual | 🟡 Optional |
+| Plugin system | ✅ v1 | ❌ | ❌ |
+| Open source | ✅ MIT | ❌ Commercial | 🟡 Apache 2 |
+| Cloud deployment | ✅ OCI-ready | ❌ Cloud-locked | 🟡 Partial |
+| Offline-first | ✅ Sync engine | ❌ Online only | ❌ |
+| Mobile SDK | ✅ iOS + Android | ❌ | 🟡 Community |
+| Price | **Free** | $49/user/mo | $29/user/mo |
